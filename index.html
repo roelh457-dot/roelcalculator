@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrap">
+    <a class="review-link" href="reviews.html" aria-label="Leave a review">Leave a review</a>
+
+
+    <div class="calc" role="application" aria-label="Simple calculator">
+      <div class="display" aria-live="polite">
+        <div id="calcExpr" class="expr"></div>
+        <div id="calcValue" class="value">0</div>
+
+
+      </div>
+
+
+
+      <div class="keys" aria-label="Calculator keypad">
+
+
+        <button class="key secondary" data-action="clear">C</button>
+        <button class="key secondary" data-action="backspace">⌫</button>
+        <button class="key secondary" data-action="percent">%</button>
+        <button class="key secondary" data-action="sqrt">√</button>
+
+        <button class="key" data-digit="7">7</button>
+        <button class="key" data-digit="8">8</button>
+        <button class="key" data-digit="9">9</button>
+        <button class="key secondary" data-op="/">÷</button>
+
+        <button class="key" data-digit="4">4</button>
+        <button class="key" data-digit="5">5</button>
+        <button class="key" data-digit="6">6</button>
+        <button class="key secondary" data-op="*">×</button>
+
+        <button class="key" data-digit="1">1</button>
+        <button class="key" data-digit="2">2</button>
+        <button class="key" data-digit="3">3</button>
+        <button class="key secondary" data-op="-">−</button>
+
+        <button class="key wide" data-digit="0">0</button>
+        <button class="key" data-action="dot">.</button>
+        <button class="key secondary" data-action="pow">xʸ</button>
+        <button class="key secondary" data-op="+">+</button>
+
+        <button class="key primary" data-action="equals" style="grid-column: 1 / span 4;">=</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
